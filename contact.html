@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Dirose Enterprise</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo-placeholder.png" alt="Dirose Enterprise Logo" class="logo-img">
+        <span class="logo-text">DIROSE ENTERPRISE</span>
+      </a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li class="dropdown">
+            <a href="#">PRODUCTS <span class="arrow">▾</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="products-men.html">MEN UNDERWEAR</a></li>
+              <li><a href="products-boys.html">BOYS UNDERWEAR</a></li>
+              <li><a href="products-girls.html">GIRLS UNDERWEAR</a></li>
+              <li><a href="products-baby.html">BABY WEAR</a></li>
+              <li><a href="products-tees.html">T-SHIRTS</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html" class="active">CONTACT US</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <section class="contact-intro">
+    <h1>REACH OUT TO OUR TEAM</h1>
+    <p>
+      We're here to help with all your apparel manufacturing needs. Whether you're a major
+      retail chain looking for a reliable production partner or have questions about our
+      manufacturing capabilities, our team is ready to assist. Contact us today and experience
+      the quality, reliability, and professionalism that has made us a trusted supplier to leading
+      retailers like Mr Price, Woolworths, and Pep for over a decade.
+    </p>
+  </section>
+
+  <section class="contact-form-section">
+    <form class="contact-form" id="contactForm">
+      <label for="name">Name <span class="required">(required)</span></label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email <span class="required">(required)</span></label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="8"></textarea>
+
+      <button type="submit" class="btn-primary">SUBMIT</button>
+    </form>
+
+    <p class="form-confirmation" id="formConfirmation"></p>
+  </section>
+
+  <section class="contact-map">
+    <img src="images/map-placeholder.png" alt="Map showing Dirose Enterprise location at 1540 Hudson Road, Port Shepstone">
+    <p>
+      Our location is easily accessible and welcoming, so please visit us! Whether you're
+      looking to explore our unique offerings or simply want to engage in a delightful
+      conversation with our staff, we are here to make your visit memorable.
+    </p>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-logo">
+      <img src="images/logo-placeholder.png" alt="Dirose Enterprise Logo">
+    </div>
+    <div class="footer-col">
+      <h4>LOCATION</h4>
+      <p>1540 Hudson Road<br>Grosvenor<br>Port Shepstone<br>South Africa</p>
+    </div>
+    <div class="footer-col">
+      <h4>HOURS</h4>
+      <p>Monday – Friday<br>7:30am – 5pm</p>
+    </div>
+    <div class="footer-col">
+      <h4>CONTACT</h4>
+      <p>0396856595 / 0396855043<br>admin@diroseenterprise.co.za</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
